@@ -418,9 +418,13 @@
 
 	"Fonts"
 	{
-		"DamageFont"
+		"dm"
 		{
-			"1" { "name" "Product Sans" "tall" "20" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "Catamaran Bold" "tall" "14" "antialias" "1" "dropshadow" "1"}
+		}
+		"l1"
+		{
+			"1" { "name" "Product Sans" "tall" "6" "antialias" "1"}
 		}
 		"Default"
 		{
@@ -472,11 +476,15 @@
 		}
 		"HudFontBiggerBold"
 		{
-			"1" { "name" "Catamaran Bold" "tall" "40" "antialias" "1" }
+			"1" { "name" "Catamaran Bold" "tall" "50" "antialias" "1" }
+		}
+		"ubernum"
+		{
+			"1" { "name" "Catamaran Bold" "tall" "20" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontBiggerBoldShadow"
 		{
-			"1" { "name" "Catamaran Bold" "tall" "40" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "Catamaran Bold" "tall" "50" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontBig"
 		{
@@ -533,7 +541,7 @@
 		}
 		"time"
 		{
-			"1" { "name" "Catamaran Bold" "tall" "14" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "Catamaran Bold" "tall" "14" "antialias" "1" "dropshadow" "1"}
 		}
 		"HudFontSmall"
 		{
@@ -578,6 +586,10 @@
 		"FontStorePrice"
 		{
 			"1" { "name" "Product Sans" "tall" "9" "antialias" "1" }
+		}
+		"medicheal"
+		{
+			"1" { "name" "Catamaran Bold" "tall" "20" "antialias" "1" }
 		}
 		"FontStoreOriginalPrice"
 		{

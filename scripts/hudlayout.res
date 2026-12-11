@@ -1259,4 +1259,20 @@
 		"mouseinputenabled"							"0"
 		"alpha"										"100"
 	}
+	"begone"
+    {
+        "fieldName" "begone"
+        "ControlName" "EditablePanel"
+        "xpos" "9999"
+    }
+
+    HudScope
+    {
+        "fieldName" "HudScope"
+        "visible" "1"
+        "enabled" "1"
+        "wide"     "640"
+        "tall"     "480"
+        "pin_to_sibling" "begone"
+    }
 }

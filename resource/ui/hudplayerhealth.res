@@ -52,8 +52,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"PlayerStatusHealthValueShadow"
-		"xpos"										"-1"
-		"ypos"										"-1"
+		"xpos"										"-2"
+		"ypos"										"-2"
 		"zpos"										"5"
 		"wide"										"80"
 		"tall"										"40"
@@ -63,7 +63,7 @@
 		"labelText"									"%Health%"
 		"textAlignment"								"center"
 		"font"										"HudFontBiggerBold"
-		"fgcolor"									"LabelTransparent"
+		"fgcolor"									"0 0 0 255"
 
 		"pin_to_sibling"							"PlayerStatusHealthValue"
 	}
@@ -622,6 +622,53 @@
 		"pin_corner_to_sibling"						"PIN_CENTER_RIGHT"
 		"pin_to_sibling_corner"						"PIN_CENTER_LEFT"
 	}
+	mid
+    	{
+        "ControlName"    "ImagePanel"
+        "fieldName"        "mid"
+        "xpos"            "c-163"
+        "ypos"            "c80"
+        "zpos"            "4"
+        "wide"            "26"
+        "tall"            "26"
+        "visible"        "1"
+        "enabled"        "1"
+        "image"            "replay/thumbnails/hp/mid.vtf"
+        "scaleImage"    "1"    
+        "alpha"            "255"
+   	}
+	low
+    	{
+        "ControlName"    "ImagePanel"
+        "fieldName"        "low"
+        "xpos"            "c-163"
+        "ypos"            "c80"
+        "zpos"            "3"
+        "wide"            "26"
+        "tall"            "26"
+        "visible"        "1"
+        "enabled"        "1"
+        "image"            "replay/thumbnails/hp/low.vtf"
+        "scaleImage"    "1"    
+        "alpha"            "0"
+   	}
+	hi
+    	{
+        "ControlName"    "ImagePanel"
+        "fieldName"        "hi"
+        "xpos"            "c-163"
+        "ypos"            "c80"
+        "zpos"            "5"
+        "wide"            "26"
+        "tall"            "26"
+        "visible"        "1"
+        "enabled"        "1"
+        "image"            "replay/thumbnails/hp/hi.vtf"
+        "scaleImage"    "1"    
+        "alpha"            "0"
+   	}
+
+	
 
 	//==================================================================================================================================================
 	// REMOVED ELEMENTS

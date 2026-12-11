@@ -8,8 +8,8 @@
 		"text_y"									"0"
 		"delta_item_end_y"							"0"
 		"delta_lifetime"							"1"
-		"delta_item_font"							"DamageFont"
-		"delta_item_font_big"						"DamageFont"
+		"delta_item_font"							"dm"
+		"delta_item_font_big"						"dm"
 		"alpha"										"255"
 	}
 	"DamageAccountValue"
@@ -17,16 +17,16 @@
 		"ControlName"								"CExLabel"
 		"fieldName"									"DamageAccountValue"
 		"xpos"										"cs-0.5"
-		"ypos"										"c63"
+		"ypos"										"c5"
 		"zpos"										"2"
 		"wide"										"80"
 		"tall"										"30"
-		"visible"									"0"
+		"visible"									"1"
 		"enabled"									"1"
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
 		"fgcolor"									"White"
-		"font"										"HudFontSmall"
+		"font"										"dm"
 	}
 	"DamageAccountValueShadow"
 	{
@@ -42,7 +42,7 @@
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
 		"fgcolor"									"LabelTransparent"
-		"font"										"HudFontSmall"
+		"font"										"dm"
 		"pin_to_sibling"							"DamageAccountValue"
 	}
 }

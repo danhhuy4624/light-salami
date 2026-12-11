@@ -4,8 +4,8 @@
 	{
 		"ControlName"								"Panel"
 		"fieldName"									"UberAnchor"
-		"xpos"										"c150"
-		"ypos"										"c90"
+		"xpos"										"cs-0.5"
+		"ypos"										"c20"
 		"zpos"										"0"
 		"wide"										"2"
 		"tall"										"40"
@@ -25,8 +25,8 @@
 		"enabled"									"1"
 		"labelText"									"#TF_UberchargeMinHUD"
 		"textAlignment"								"center"
-		"font"										"HudFontBiggerBoldShadow"
-		"fgcolor"									"White"
+		"font"										"ubernum"
+		"fgcolor"									"216 190 216 255"
 
 		"pin_to_sibling"							"UberAnchor"
 		"pin_corner_to_sibling"						"PIN_CENTER_TOP"
@@ -45,7 +45,7 @@
 		"enabled"									"1"
 		"labelText"									"#TF_IndividualUberchargesMinHUD"
 		"textAlignment"								"center"
-		"font"										"HudFontBiggerBoldShadow"
+		"font"										"ubernum"
 		"fgcolor"									"White"
 
 		"pin_to_sibling"							"UberAnchor"

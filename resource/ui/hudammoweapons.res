@@ -36,8 +36,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"AmmoInClipShadow"
-		"xpos"										"-1"
-		"ypos"										"-1"
+		"xpos"										"-2"
+		"ypos"										"-2"
 		"zpos"										"5"
 		"wide"										"60"
 		"tall"										"40"
@@ -46,7 +46,7 @@
 		"textAlignment"								"east"
 		"labelText"									"%Ammo%"
 		"font"										"HudFontBiggerBold"
-		"fgcolor"									"LabelTransparent"
+		"fgcolor"									"0 0 0 255"
 
 		"pin_to_sibling"							"AmmoInClip"
 	}
@@ -74,8 +74,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"AmmoInReserveshadow"
-		"xpos"										"-1"
-		"ypos"										"0"
+		"xpos"										"-2"
+		"ypos"										"-1"
 		"zpos"										"7"
 		"wide"										"60"
 		"tall"										"41"
@@ -84,7 +84,7 @@
 		"textAlignment"								"west"
 		"labelText"									"%AmmoInReserve%"
 		"font"										"HudFontMediumSmallBold"
-		"fgcolor"									"LabelTransparent"
+		"fgcolor"									"0 0 0 255"
 
 		"pin_to_sibling"							"AmmoInReserve"
 	}
@@ -112,8 +112,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"AmmonoClipshadow"
-		"xpos"										"-1"
-		"ypos"										"-1"
+		"xpos"										"-2"
+		"ypos"										"-2"
 		"zpos"										"5"
 		"wide"										"80"
 		"tall"										"40"
@@ -122,7 +122,7 @@
 		"textAlignment"								"center"
 		"labelText"									"%Ammo%"
 		"font"										"HudFontBiggerBold"
-		"fgcolor"									"LabelTransparent"
+		"fgcolor"									"0 0 0 255"
 
 		"pin_to_sibling"							"AmmoNoClip"
 	}

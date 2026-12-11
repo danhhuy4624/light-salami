@@ -2,19 +2,29 @@
 event HudHealthBonusPulse
 {
 	Animate			PlayerStatusHealthValue			FgColor		"Main"					Linear		0.0		0.0
-
+	Animate	hi		Alpha		"255"				Linear 0.0 0.0
+	Animate	mid 	Alpha		"0"					Linear 0.0 0.0
 	RunEvent		HudHealthBonusPulseLoop			0.4
+}
+event HudHealthBonusPulseLoop
+{
+	RunEvent HudHealthBonusPulse 0.0
 }
 event HudHealthBonusPulseStop
 {
 	StopEvent		HudHealthBonusPulse				0.0
 	StopEvent		HudHealthBonusPulseLoop			0.0
+	Animate	hi		Alpha		"0"					Linear 0.0 0.0
+	Animate	mid 	Alpha		"255"				Linear 0.0 0.0
 
 	Animate			PlayerStatusHealthValue			FgColor		"White"					Linear		0.0		0.0
 }
 //=====================================================================================================================
 event HudHealthDyingPulse
 {
+	Animate	low		Alpha		"255"				Linear 0.0 0.0
+	Animate	mid 	Alpha		"0"					Linear 0.0 0.0
+	
 	Animate			PlayerStatusHealthValue			FgColor		"Low"					Linear		0.0		0.0
 
 	RunEvent		HudHealthDyingPulseLoop			0.25
@@ -23,6 +33,8 @@ event HudHealthDyingPulseStop
 {
 	StopEvent		HudHealthDyingPulse				0.0
 	StopEvent		HudHealthDyingPulseLoop			0.0
+	Animate	low 	Alpha		"0"					Linear 0.0 0.0
+	Animate	mid  	Alpha		"255"				Linear 0.0 0.0
 
 	Animate			PlayerStatusHealthValue			FgColor		"White"					Linear		0.0		0.0
 }
@@ -41,7 +53,7 @@ event HudLowAmmoPulseStop
 	StopEvent		HudLowAmmoPulseLoop				0.0
 
 	Animate			AmmoInClip						FgColor		"White"					Linear		0.0		0.0
-	Animate			AmmoInReserve					FgColor		"White"					Linear		0.0		0.0
+	Animate			AmmoInReserve					FgColor		"Main"					Linear		0.0		0.0
 	Animate			AmmoNoClip						FgColor		"White"					Linear		0.0		0.0
 }
 //=====================================================================================================================
