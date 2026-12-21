@@ -8,10 +8,10 @@
 		"Main"												"216 190 216 255"
 		"Low"												"225 75 75 255"
 
-		"Orange"											"216 190 216 255"
-		"OrangeDim"											"216 190 216 255"
-		"LightOrange"										"216 190 216 255"
-		"TFOrange"											"216 190 216 255"
+		"Orange"											"main"
+		"OrangeDim"											"main"
+		"LightOrange"										"main"
+		"TFOrange"											"main"
 		"Purple"											"137 69 99 255"
 
 		"QuestGold"											"208 147 75 255"
@@ -169,19 +169,19 @@
 
 		"SaleGreen"											"80 175 115 255"
 
-		"LightRed"											"216 190 216 255"
-		"LighterRed"										"216 190 216 255"
+		"LightRed"											"main"
+		"LighterRed"										"main"
 		"LighterDarkBrown"									"72 71 70 255"
 		"DarkBrown"											"0 0 0 255"
 
 		"UpgradeDefaultFg"									"225 220 220 255"
 		"UpgradeDefaultBg"									"32 30 30 255"
 		"UpgradeArmedFg"									"225 220 220 255"
-		"UpgradeArmedBg"									"216 190 216 255"
+		"UpgradeArmedBg"									"main"
 		"UpgradeDepressedFg"								"32 30 30 255"
-		"UpgradeDepressedBg"								"216 190 216 255"
+		"UpgradeDepressedBg"								"main"
 		"UpgradeSelectedFg"									"32 30 30 255"
-		"UpgradeSelectedBg"									"216 190 216 255"
+		"UpgradeSelectedBg"									"main"
 		"UpgradeDisabledFg"									"32 30 30 255"
 		"UpgradeDisabledBg"									"0 0 0 255"
 	}

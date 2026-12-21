@@ -26,7 +26,7 @@
 		"labelText"									"#TF_UberchargeMinHUD"
 		"textAlignment"								"center"
 		"font"										"ubernum"
-		"fgcolor"									"216 190 216 255"
+		"fgcolor"									"main"
 
 		"pin_to_sibling"							"UberAnchor"
 		"pin_corner_to_sibling"						"PIN_CENTER_TOP"

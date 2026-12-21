@@ -106,6 +106,6 @@
 		"enabled"									"1"
 		"proportionaltoparent"						"1"
 		"paintbackground"							"1"
-		"bgcolor_override"							"216 190 216 255"
+		"bgcolor_override"							"main"
 	}
 }
