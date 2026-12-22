@@ -7,8 +7,8 @@
 		"White"												"0 0 0 255"
 		"Main"												"216 190 216 255"
 		"Gray"												"0 0 0 255"
-		"BlackGray"											"main"
-		"BlackMedium"										"main"
+		"BlackGray"											"216 190 216 255"
+		"BlackMedium"										"216 190 216 255"
 		"Black"												"0 0 0 255"
 		"TransparentBlack"									"0 0 0 125"
 	}
